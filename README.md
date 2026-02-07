@@ -1,1 +1,1 @@
-# audacity-agentic-ai
+# udacity-agentic-ai
